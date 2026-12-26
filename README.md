@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=378ADD&center=true&vCenter=true&width=560&lines=Automations+with+n8n%2C+APIs+and+webhooks;Data+dashboards+in+Power+BI;Custom+websites+and+applications;AI+applied+to+real+processes;AI+agents%2C+RAG+and+MCP+servers+at+work" alt="Automations with n8n, APIs and webhooks · Data dashboards in Power BI · Custom websites and applications · AI applied to real processes · AI agents, RAG and MCP servers at work">
 
+[![My website](https://img.shields.io/badge/My_website-ff6a45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gustavodoganelli.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-gabriel-doganelli-208087276)
 [![Website](https://img.shields.io/badge/doganelliautomacoes.pages.dev-0b1628?style=for-the-badge&logo=cloudflarepages&logoColor=F38020)](https://doganelliautomacoes.pages.dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gustadoganelli/portfolio)
@@ -185,6 +186,7 @@ I keep studying on Alura: every course has hands-on exercises and ends with a pu
 ## 📫 Contact
 
 - 💼 LinkedIn: [gustavo-gabriel-doganelli](https://www.linkedin.com/in/gustavo-gabriel-doganelli-208087276)
+- 🧭 My website: [gustavodoganelli.pages.dev](https://gustavodoganelli.pages.dev) (in Portuguese)
 - 🌐 Website: [doganelliautomacoes.pages.dev](https://doganelliautomacoes.pages.dev)
 - 💬 WhatsApp: [+55 11 93933-3779](https://api.whatsapp.com/send?phone=5511939333779&text=Hi%20Gustavo!%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20talk%20about%20a%20project.)
 
